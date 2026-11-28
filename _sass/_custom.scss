@@ -1,0 +1,132 @@
+/*******************************************************************************
+ * Site-specific design overrides (loaded last in assets/css/main.scss)
+ ******************************************************************************/
+
+// Typography: Inter at a regular weight instead of the theme's Roboto Light (300)
+body {
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    sans-serif;
+  font-weight: 400;
+}
+
+.navbar {
+  font-weight: 400;
+}
+
+.post-title {
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+.post-header .desc a {
+  font-weight: 500;
+}
+
+// About page: contact list in the body font instead of monospace
+.profile .more-info {
+  font-family: inherit;
+}
+
+// About page: "Open to research internships" badge under the subtitle
+.availability {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.35rem;
+  margin-bottom: 1rem;
+  padding: 0.3rem 0.8rem;
+  border: 1px solid var(--global-theme-color);
+  border-radius: 999px;
+  color: var(--global-theme-color);
+  font-size: 0.85rem;
+  font-weight: 500;
+
+  .dot {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 50%;
+    background: #22c55e;
+    box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.2);
+  }
+}
+
+// About page: section headings (News, Research Interests, Publications, ...) with an accent bar
+.section-title {
+  margin-top: 2.75rem;
+  margin-bottom: 1rem;
+  padding-left: 0.7rem;
+  border-left: 4px solid var(--global-theme-color);
+  font-size: 1.3rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+// News: dates in a muted color so the news text stands out
+.news th {
+  color: var(--global-text-color-light);
+  font-weight: 500;
+}
+
+// News text color set explicitly: the theme otherwise relies on JS adding .table-dark in dark mode,
+// and when that runs late the text stays dark on the dark background
+.news .table td {
+  color: var(--global-text-color);
+}
+
+// Publications: one-line summary, and a line with the venue badge and paper number above each title
+.publication-summary {
+  color: var(--global-text-color-light);
+}
+
+.paper-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  height: 1rem;
+  margin-bottom: 0.2rem;
+  line-height: 1.2;
+}
+
+.paper-meta .award-label {
+  font-size: 0.8rem;
+}
+
+// Push the thumbnail down by the badge line (1rem + 0.2rem) so it starts level with the title.
+// Only side by side (sm and up); on narrow screens the thumbnail stacks above the text.
+@media (min-width: 576px) {
+  .row.has-paper-meta > .abbr {
+    padding-top: 1.2rem;
+  }
+}
+
+.venue-badge {
+  display: inline-block;
+  padding: 0.08rem 0.45rem;
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--global-theme-color) 12%, transparent);
+  color: var(--global-theme-color);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+
+  &.pre {
+    background: color-mix(in srgb, var(--global-text-color) 8%, transparent);
+    color: var(--global-text-color-light);
+  }
+
+  // workshops in blue, next to the purple main-conference badges
+  &.ws {
+    background: color-mix(in srgb, #2563eb 12%, transparent);
+    color: #2563eb;
+
+    html[data-theme="dark"] & {
+      background: color-mix(in srgb, #60a5fa 15%, transparent);
+      color: #60a5fa;
+    }
+  }
+}

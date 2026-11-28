@@ -64,11 +64,9 @@ cv:
     Interests:
       - name: Computer Vision and Machine Learning
         keywords:
-          - Optical Flow
-          - Video Diffusion Models
-          - Novel Sensors (Event Camera, LiDAR, RADAR)
-          - Image Restoration & Video Restoration
-          - Multi-Agent Reinforcement Learning
+          - Video-to-Audio
+          - Video Diffusion
+          - MA-RL
 
     Publications:
       - title: "[P4] Do LLMs Act on What They Know? From Partner Representations to Cooperative Actions"

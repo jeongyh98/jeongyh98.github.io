@@ -2,7 +2,8 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>VILAB KAIST</a>
+subtitle: <a href='https://vi.kaist.ac.kr/'>VILAB KAIST</a>
+availability: Open to research internships · Spring 2027 # badge under the subtitle; remove this line to hide it
 
 profile:
   align: right
@@ -10,8 +11,10 @@ profile:
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>📧 <a href="mailto:jeongyh98@kaist.ac.kr">jeongyh98@kaist.ac.kr</a></p>
+    <p><i class="fa-solid fa-file-lines"></i> <a href="/assets/pdf/CV.pdf">CV (PDF)</a></p>
     <p><i class="fa-brands fa-github"></i> <a href="https://github.com/jeongyh98">github.com/jeongyh98</a></p>
     <p><i class="fa-brands fa-linkedin"></i> <a href="https://www.linkedin.com/in/yuhwan-jeong-a0380132b">LinkedIn</a></p>
+    <p><i class="fa-brands fa-x-twitter"></i> <a href="https://x.com/jyhwan98">@jyhwan98</a></p>
     <p><i class="fa-solid fa-graduation-cap"></i> <a href="https://scholar.google.com/citations?user=12QxXIsAAAAJ">Google Scholar</a></p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
@@ -33,11 +36,11 @@ education:
 
 research_interests:
   topics:
-    - "V2A"
-    - "Video Diffusion Models"
-    - "Multi-Agent Reinforcement Learning"
+    - "Video-to-Audio"
+    - "Video Diffusion"
+    - "MA-RL"
 ---
 
-Hello! I am a third-year Ph.D. student in VILAB led by Prof. Kuk-Jin Yoon in the Department of Mechanical Engineering at KAIST. I work on Generative Models and Optical Flow. I aim to bridge the gap between high-fidelity scene generation and robust motion estimation, enabling models to adapt quickly to diverse and dynamic environments. Accuracy and Generalization are my core goals, and I benchmark my methods rigorously using both established datasets and real-world conditions.
+Hello! I am a third-year Ph.D. student in VILAB led by Prof. Kuk-Jin Yoon in the Department of Mechanical Engineering at KAIST. My current research focuses on video-to-audio generation, video diffusion, and multi-agent reinforcement learning (MA-RL). Previously, I worked on robust visual perception with novel sensors such as event cameras, covering optical flow, image restoration, and multi-sensor datasets for autonomous driving. Through this work, I have gained extensive hands-on experience in building large-scale datasets and handling multi-sensor systems, including event, RGB, and thermal cameras, 4D radar, and LiDAR.
 
-I enjoy open discussions on research and practice, and I am always open to exchanging ideas on Generative Models, Optical Flow, and broader computer vision topics. Please feel free to get in touch by email or on LinkedIn.
+I enjoy open discussions on research and practice, and I am always open to exchanging ideas on video-to-audio generation, video diffusion, MA-RL, and broader computer vision topics. Please feel free to get in touch by email or on LinkedIn.

@@ -64,7 +64,7 @@ ul.task-list input[type="checkbox"] {
     font-family: monospace;
 
     p {
-      display: inline-block;
+      display: block; // one link per line, even when two short ones would fit side by side
       margin: 0;
     }
   }

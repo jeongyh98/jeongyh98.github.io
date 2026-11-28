@@ -78,7 +78,7 @@
       }
 
       .title {
-        font-weight: bolder;
+        font-weight: 600;
       }
 
       .author {
@@ -122,9 +122,23 @@
             color: var(--global-theme-color);
             border-color: var(--global-theme-color);
           }
+
+          // icons in the theme color (purple in light mode, cyan in dark mode)
+          i {
+            color: var(--global-theme-color);
+          }
         }
-        a.award.btn {
-          border-color: var(--global-highlight-color);
+      }
+
+      .award-label {
+        display: inline-block;
+        color: var(--global-highlight-color);
+        font-style: normal;
+        white-space: nowrap;
+
+        // the dark red highlight color is hard to read on the dark background
+        html[data-theme="dark"] & {
+          color: v.$red-color;
         }
       }
 

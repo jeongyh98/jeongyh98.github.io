@@ -12,6 +12,9 @@ layout: default
       {% endif %}
     </h1>
     <p class="desc">{{ page.subtitle }}</p>
+    {% if page.availability %}
+      <div class="availability"><span class="dot"></span>{{ page.availability }}</div>
+    {% endif %}
   </header>
 
   <article>
@@ -42,7 +45,7 @@ layout: default
 
     <!-- News -->
     {% if page.announcements and page.announcements.enabled %}
-      <h2>
+      <h2 class="section-title">
         <a href="{{ '/news/' | relative_url }}" style="color: inherit">News</a>
       </h2>
       {% include news.liquid limit=true %}
@@ -50,7 +53,7 @@ layout: default
 
     <!-- Research Interests -->
     {% if page.research_interests %}
-      <h2>Research Interests</h2>
+      <h2 class="section-title">Research Interests</h2>
       <div class="research-interests">
         <ul>
           {% for topic in page.research_interests.topics %}
@@ -62,15 +65,16 @@ layout: default
 
     <!-- Selected papers -->
     {% if page.selected_papers %}
-      <h2>
+      <h2 class="section-title">
         <a href="{{ '/publications/' | relative_url }}" style="color: inherit">Publications</a>
       </h2>
+      {% include publication_summary.liquid %}
       {% include selected_papers.liquid %}
     {% endif %}
 
     <!-- Education -->
     {% if page.education and page.education.size > 0 %}
-      <h2>
+      <h2 class="section-title">
         <a href="{{ '/cv/' | relative_url }}" style="color: inherit">Education</a>
       </h2>
       <div class="education">
@@ -82,7 +86,7 @@ layout: default
 
     <!-- Selected projects -->
     {% if page.selected_projects %}
-      <h2>
+      <h2 class="section-title">
         <a href="{{ '/projects/' | relative_url }}" style="color: inherit">Projects</a>
       </h2>
       {% include selected_projects.liquid %}

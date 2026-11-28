@@ -1,0 +1,25 @@
+{% comment %}
+  One-line publication summary, e.g. "11 conference papers (C1–C11) · 1 workshop paper (W1) · 4 preprints (P1–P4)".
+  Counts come from the `tag` field in _bibliography/papers.bib (C = conference, W = workshop, P = preprint),
+  so they update automatically when a paper is added.
+{% endcomment %}
+{% capture n_conf %}{% bibliography_count -q @*[tag~=C] %}{% endcapture %}
+{% capture n_work %}{% bibliography_count -q @*[tag~=W] %}{% endcapture %}
+{% capture n_pre %}{% bibliography_count -q @*[tag~=P] %}{% endcapture %}
+{% assign n_conf = n_conf | strip | plus: 0 %}
+{% assign n_work = n_work | strip | plus: 0 %}
+{% assign n_pre = n_pre | strip | plus: 0 %}
+{% assign parts = '' | split: '' %}
+{% if n_conf > 0 %}
+  {% capture part %}{{ n_conf }} conference paper{% if n_conf > 1 %}s{% endif %} (C1{% if n_conf > 1 %}–C{{ n_conf }}{% endif %}){% endcapture %}
+  {% assign parts = parts | push: part %}
+{% endif %}
+{% if n_work > 0 %}
+  {% capture part %}{{ n_work }} workshop paper{% if n_work > 1 %}s{% endif %} (W1{% if n_work > 1 %}–W{{ n_work }}{% endif %}){% endcapture %}
+  {% assign parts = parts | push: part %}
+{% endif %}
+{% if n_pre > 0 %}
+  {% capture part %}{{ n_pre }} preprint{% if n_pre > 1 %}s{% endif %} (P1{% if n_pre > 1 %}–P{{ n_pre }}{% endif %}){% endcapture %}
+  {% assign parts = parts | push: part %}
+{% endif %}
+<p class="publication-summary">{{ parts | join: ' · ' }}</p>
