@@ -16,6 +16,8 @@
   {% assign venue_name = 'ECCV' %}
 {% elsif venue_src contains 'Neural Information Processing' %}
   {% assign venue_name = 'NeurIPS' %}
+{% elsif venue_src contains 'AAAI' %}
+  {% assign venue_name = 'AAAI' %}
 {% endif %}
 {% assign venue_badge = '' %}
 {% if entry.venue %}

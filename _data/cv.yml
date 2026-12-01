@@ -1,6 +1,6 @@
 cv:
   name: Yuhwan Jeong
-  headline: PhD candidate in KAIST
+  headline: Ph.D. Candidate at KAIST
   email: jeongyh98@kaist.ac.kr
   location: Daejeon, South Korea
   photo: ""
@@ -19,6 +19,7 @@ cv:
         highlights:
           - "GPA: 3.89/4.3"
           - "Advisor: Kuk-Jin Yoon"
+          - "Expected graduation: August 2028"
 
       - institution: Korea Advanced Institute of Science and Technology (KAIST)
         location: Daejeon, South Korea
@@ -55,96 +56,110 @@ cv:
           - Human skeleton prediction using deep learning-based vision models
           - Motion estimation from camera data
 
-      - company: KAIST Times
-        position: Photo Journalist & Associate Editor
-        location: Daejeon, South Korea
-        start_date: 2017
-        end_date: 2020
-
     Interests:
       - name: Computer Vision and Machine Learning
         keywords:
           - Video-to-Audio
-          - Video Diffusion
-          - MA-RL
+          - Video Diffusion Models
+          - Multi-Agent Reinforcement Learning
+          - Novel Sensors (Event Camera, LiDAR, RADAR)
 
     Publications:
-      - title: "[P4] Do LLMs Act on What They Know? From Partner Representations to Cooperative Actions"
+      - title: "[C13] Scaling Event-Based Deblurring Supervision via Event-Guided Reblurring"
+        publisher: The 41st Annual AAAI Conference on Artificial Intelligence (AAAI-27), 2027
+        releaseDate: 2027
+        summary: "Yuhwan Jeong*, Hoonhee Cho*, and Kuk-Jin Yoon"
+
+      - title: "[C12] PointDPS: Diffusion Posterior Sampling for Point Cloud Inverse Problems"
+        publisher: The 41st Annual AAAI Conference on Artificial Intelligence (AAAI-27), 2027
+        releaseDate: 2027
+        summary: "Changgyoon Oh*, Seonkyu Song*, Yuhwan Jeong*, Minseok Kim, and Kuk-Jin Yoon"
+
+      - title: "[P3] Do LLMs Act on What They Know? From Partner Representations to Cooperative Actions"
+        url: https://arxiv.org/abs/2610.08129
         publisher: Pre-print, 2026
         releaseDate: 2026
         summary: "Yuhwan Jeong*, Jinnyeong Yang*, and Kuk-Jin Yoon"
 
-      - title: "[P3] Partially Observable Zero-Shot Coordination by Predicting Intention of Partner"
+      - title: "[P2] Partially Observable Zero-Shot Coordination by Predicting Intention of Partner"
+        url: https://arxiv.org/abs/2610.08142
         publisher: Pre-print, 2026
         releaseDate: 2026
         summary: "Jinnyeong Yang*, Yuhwan Jeong*, Hoyong Kwon*, Minseok Kim, Jihun Kim, and Kuk-Jin Yoon"
 
-      - title: "[P2] Counterfactual Discovery of Motion-Effect Circuits in Video Diffusion Transformers"
+      - title: "[P1] Counterfactual Discovery of Motion-Effect Circuits in Video Diffusion Transformers"
         publisher: Pre-print, 2026
         releaseDate: 2026
         summary: "Jegyeong Cho*, Yuhwan Jeong*, Changgyoon Oh*, and Kuk-Jin Yoon"
 
-      - title: "[P1] Controllable Event-Guided Diffusion for Motion Blur Synthesis with Additional Blur-Free Data"
-        publisher: Pre-print, 2026
-        releaseDate: 2026
-        summary: "Yuhwan Jeong*, Hoonhee Cho*, and Kuk-Jin Yoon"
-
       - title: "[W1] Reuse Before You Retrieve: Diagnosing Headroom and Complementarity for Test-Time Augmentation of Embodied Multimodal Policies"
-        publisher: ECCV 2026 Workshop on Embodied Multimodal Reasoning in Physical Environments, 2026
+        url: https://arxiv.org/abs/2608.17484
+        publisher: European Conference on Computer Vision (ECCV) Workshop on Embodied Multimodal Reasoning in Physical Environments, 2026
         releaseDate: 2026
         summary: "Yuhwan Jeong and Kuk-Jin Yoon"
 
       - title: "[C11] FrozenDrive: Zero-Shot Text-Guided Driving Scene Generation and Data Augmentation with Parameter-Free Frozen Diffusion Model"
+        url: https://arxiv.org/pdf/2606.20110
         publisher: European Conference on Computer Vision (ECCV), 2026
         releaseDate: 2026
         summary: "Yuhwan Jeong*, Hyeonseong Kim*, Daehyun We*, Seonkyu Song*, Jinnyeong Yang*, Hyun-Kurl Jang, Youngho Yoon, and Kuk-Jin Yoon"
 
       - title: "[C10] DSERT-RoLL: Robust Multi-Modal Perception for Diverse Driving Conditions with Stereo Event-RGB-Thermal Cameras, 4D Radar, and Dual-LiDAR"
+        url: https://openaccess.thecvf.com/content/CVPR2026/papers/Cho_DSERT-RoLL_Robust_Multi-Modal_Perception_for_Diverse_Driving_Conditions_with_Stereo_CVPR_2026_paper.pdf
         publisher: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026
         releaseDate: 2026
         summary: "Hoonhee Cho*, Jae-Young Kang*, Yuhwan Jeong*, Yunseo Yang, Wonyoung Lee, Youngho Kim, and Kuk-Jin Yoon"
 
       - title: "[C9] Event-based Motion Deblurring with Unpaired Data"
+        url: https://openaccess.thecvf.com/content/CVPR2026/html/Cho_Event-based_Motion_Deblurring_with_Unpaired_Data_CVPR_2026_paper.html
         publisher: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026
         releaseDate: 2026
         summary: "Hoonhee Cho*, Yuhwan Jeong*, and Kuk-Jin Yoon (Highlight Paper)"
 
       - title: "[C8] Robust Adverse Weather Removal via Spectral-based Spatial Grouping"
+        url: https://openaccess.thecvf.com/content/ICCV2025/papers/Jeong_Robust_Adverse_Weather_Removal_via_Spectral-based_Spatial_Grouping_ICCV_2025_paper.pdf
         publisher: IEEE/CVF International Conference on Computer Vision (ICCV), 2025
         releaseDate: 2025
         summary: "Yuhwan Jeong*, Yunseo Yang*, Youngho Yoon*, and Kuk-Jin Yoon"
 
       - title: "[C7] Learning Large Motion Estimation from Intermediate Representations with a High-Resolution Optical Flow Dataset Featuring Long-Range Dynamic Motion"
+        url: https://openaccess.thecvf.com/content/ICCV2025/papers/Cho_Learning_Large_Motion_Estimation_from_Intermediate_Representations_with_a_High-Resolution_ICCV_2025_paper.pdf
         publisher: IEEE/CVF International Conference on Computer Vision (ICCV), 2025
         releaseDate: 2025
-        summary: "Hoonhee Cho*, Yuhwan Jeong*, and Kuk-Jin Yoon (Highlight Paper)"
+        summary: "Hoonhee Cho*, Yuhwan Jeong*, and Kuk-Jin Yoon (Highlight Paper, 2.36%)"
 
       - title: "[C6] Unifying Low-Resolution and High-Resolution Alignment by Event Cameras for Space-Time Video Super-Resolution"
+        url: https://openaccess.thecvf.com/content/WACV2025/papers/Cho_Unifying_Low-Resolution_and_High-Resolution_Alignment_by_Event_Cameras_for_Space-Time_WACV_2025_paper.pdf
         publisher: IEEE/CVF Winter Conference on Applications of Computer Vision (WACV), 2025
         releaseDate: 2025
         summary: "Hoonhee Cho, Jae-Young Kang, Taewoo Kim, Yuhwan Jeong, and Kuk-Jin Yoon"
 
       - title: "[C5] A Benchmark Dataset for Event-guided Human Pose Estimation and Tracking in Extreme Conditions"
+        url: https://proceedings.neurips.cc/paper_files/paper/2024/file/f304e427cfe6bb762fe1bf18516c8a87-Paper-Datasets_and_Benchmarks_Track.pdf
         publisher: Advances in Neural Information Processing Systems (NeurIPS), 2024
         releaseDate: 2024
         summary: "Hoonhee Cho*, Taewoo Kim*, Yuhwan Jeong, and Kuk-Jin Yoon"
 
       - title: "[C4] Towards Real-world Event-guided Low-light Video Enhancement and Deblurring"
+        url: https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/01982.pdf
         publisher: European Conference on Computer Vision (ECCV), 2024
         releaseDate: 2024
         summary: "Taewoo Kim, Jaeseok Jeong, Hoonhee Cho, Yuhwan Jeong, and Kuk-Jin Yoon"
 
       - title: "[C3] Towards Robust Event-based Networks for Nighttime via Unpaired Day-to-Night Event Translation"
+        url: https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/08432.pdf
         publisher: European Conference on Computer Vision (ECCV), 2024
         releaseDate: 2024
         summary: "Yuhwan Jeong*, Hoonhee Cho*, and Kuk-Jin Yoon"
 
       - title: "[C2] TTA-EVF: Test-time Adaptation for Event-based Video Frame Interpolation via Reliable Pixel and Sample Estimation"
+        url: https://openaccess.thecvf.com/content/CVPR2024/papers/Cho_TTA-EVF_Test-Time_Adaptation_for_Event-based_Video_Frame_Interpolation_via_Reliable_CVPR_2024_paper.pdf
         publisher: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2024
         releaseDate: 2024
         summary: "Hoonhee Cho, Taewoo Kim, Yuhwan Jeong, and Kuk-Jin Yoon"
 
       - title: "[C1] Non-coaxial Event-guided Motion Deblurring with Spatial Alignment"
+        url: https://openaccess.thecvf.com/content/ICCV2023/papers/Cho_Non-Coaxial_Event-Guided_Motion_Deblurring_with_Spatial_Alignment_ICCV_2023_paper.pdf
         publisher: IEEE/CVF International Conference on Computer Vision (ICCV), 2023
         releaseDate: 2023
         summary: "Hoonhee Cho, Yuhwan Jeong, Taewoo Kim, and Kuk-Jin Yoon"
@@ -202,18 +217,11 @@ cv:
       - bullet: "Teaching Assistant, Special Topics in Mechanical Engineering Practice: Programming for Mechanical Engineering Problem Solving (Spring 2024)"
 
     Academic Services:
-      - bullet: "IEEE Transactions on Circuits and Systems for Video Technology (TCSVT), 2025"
-      - bullet: "Engineering Applications of Artificial Intelligence (EAAI), 2026"
-      - bullet: "Pattern Recognition, 2026"
-      - bullet: "International Conference on Computer Vision (ICCV), 2025"
-      - bullet: "Neural Information Processing Systems (NeurIPS), 2025"
-      - bullet: "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026"
-      - bullet: "European Conference on Computer Vision (ECCV), 2026"
-      - bullet: "Neural Information Processing Systems (NeurIPS), 2026"
-      - bullet: "The British Machine Vision Association (BMVC), 2026"
+      - bullet: "**Journal Reviewer:** IEEE Transactions on Circuits and Systems for Video Technology (TCSVT) 2025, Engineering Applications of Artificial Intelligence (EAAI) 2026, Pattern Recognition 2026, IEEE Transactions on Multimedia (TMM) 2026, IEEE Transactions on Image Processing (TIP) 2026"
+      - bullet: "**Conference Reviewer:** ICCV 2025, ECCV 2026, NeurIPS 2025 & 2026, CVPR 2026, BMVC 2026, AAAI 2027, ICLR 2027"
 
     Languages:
       - name: Korean
         summary: First language
       - name: English
-        summary: Basic professional proficiency
+        summary: Professional working proficiency
