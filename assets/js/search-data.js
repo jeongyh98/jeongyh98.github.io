@@ -51,6 +51,11 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_5/";
+            },},{id: "news-two-papers-accepted-at-aaai-2027",
+          title: 'Two papers accepted at AAAI 2027!',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_6/";
             },},{id: "projects-development-of-data-augmentation-and-sensor-fusion-technologies-for-robust-autonomous-driving",
           title: 'Development of Data Augmentation and Sensor Fusion Technologies for Robust Autonomous Driving',
           description: "Project Leader · December 2024 – December 2025 · Funded by 42DOT",
@@ -76,7 +81,7 @@ ninja.data = [{
         title: 'CV',
         section: 'Socials',
         handler: () => {
-          window.open("/assets/pdf/CV.pdf", "_blank");
+          window.open("/assets/pdf/Yuhwan_Jeong_CV.pdf", "_blank");
         },
       },{
         id: 'social-email',
