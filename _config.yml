@@ -13,6 +13,7 @@ footer_text: >
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
 keywords: Yuhwan Jeong, KAIST, VILAB, computer vision, machine learning, video-to-audio, video diffusion, multi-agent reinforcement learning, MA-RL, event camera, autonomous driving # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
+timezone: Asia/Seoul # dates in _news/ etc. are shown in Korean time (otherwise UTC shifts them a day earlier)
 icon: car.ico # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
 url: https://jeongyh98.github.io # the base hostname & protocol for your site
