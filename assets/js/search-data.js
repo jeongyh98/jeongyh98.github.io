@@ -56,7 +56,10 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_6/";
-            },},{id: "projects-development-of-data-augmentation-and-sensor-fusion-technologies-for-robust-autonomous-driving",
+            },},{id: "news-our-paper-scaling-event-based-deblurring-supervision-via-event-guided-reblurring-has-been-selected-for-an-oral-presentation-at-aaai-2027",
+          title: 'Our paper “Scaling Event-Based Deblurring Supervision via Event-Guided Reblurring” has been selected for...',
+          description: "",
+          section: "News",},{id: "projects-development-of-data-augmentation-and-sensor-fusion-technologies-for-robust-autonomous-driving",
           title: 'Development of Data Augmentation and Sensor Fusion Technologies for Robust Autonomous Driving',
           description: "Project Leader · December 2024 – December 2025 · Funded by 42DOT",
           section: "Projects",handler: () => {
