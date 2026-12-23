@@ -68,7 +68,7 @@ cv:
       - title: "[C13] Scaling Event-Based Deblurring Supervision via Event-Guided Reblurring"
         publisher: The 41st Annual AAAI Conference on Artificial Intelligence (AAAI-27), 2027
         releaseDate: 2027
-        summary: "Yuhwan Jeong*, Hoonhee Cho*, and Kuk-Jin Yoon"
+        summary: "Yuhwan Jeong*, Hoonhee Cho*, and Kuk-Jin Yoon (Oral Presentation)"
         url: https://arxiv.org/abs/2612.10575
 
       - title: "[C12] PointDPS: Diffusion Posterior Sampling for Point Cloud Inverse Problems"
