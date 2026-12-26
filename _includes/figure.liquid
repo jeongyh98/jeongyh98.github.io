@@ -1,6 +1,18 @@
-{% assign img_path = include.path | remove: '.jpg' | remove: '.jpeg' | remove: '.png' | remove: '.tiff' | remove: '.gif' %}
+{% assign img_path = include.path | remove: '.jpg' | remove: '.jpeg' | remove: '.png' | remove: '.PNG' | remove: '.tiff' | remove: '.gif' %}
 {% assign parts = include.path | split: '.' %}
-{% assign ext = parts.last %}
+{% assign ext = parts.last | downcase %}
+{% comment %}
+  Zoomable image with auto scaling: medium-zoom copies only the <img>, so srcset keeps the small version
+  on screen while the original (data-zoom-src) loads for the zoomed view.
+{% endcomment %}
+{% assign zoom_original = false %}
+{% if include.zoomable and site.imagemagick.enabled %}
+  {% unless include.avoid_scaling %}
+    {% if ext == 'gif' or ext == 'jpeg' or ext == 'jpg' or ext == 'png' or ext == 'tiff' %}
+      {% assign zoom_original = true %}
+    {% endif %}
+  {% endunless %}
+{% endif %}
 
 <figure
   {% if include.slot %}
@@ -71,12 +83,17 @@
       {% if include.zoomable %}
         data-zoomable
       {% endif %}
+      {% if zoom_original %}
+        data-zoom-src="{{ include.path | relative_url }}"
+        srcset="{% for i in site.imagemagick.widths %}{{ img_path | relative_url }}-{{ i }}.webp {{ i }}w,{% endfor %}"
+        sizes="{{ include.sizes | default: '95vw' }}"
+      {% endif %}
       {% if include.loading %}
         loading="{{ include.loading }}"
       {% elsif site.lazy_loading_images %}
         loading="lazy"
       {% endif %}
-      onerror="this.onerror=null; $('.responsive-img-srcset').remove();"
+      onerror="this.onerror=null; this.removeAttribute('srcset'); $('.responsive-img-srcset').remove();"
     >
   </picture>
 
