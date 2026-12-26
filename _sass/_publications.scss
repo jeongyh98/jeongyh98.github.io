@@ -49,6 +49,11 @@
         margin-bottom: 0;
       }
 
+      // Links to a paper's id (e.g. from the about page text) stop below the fixed nav bar.
+      > .row > div {
+        scroll-margin-top: 66px;
+      }
+
       .preview {
         display: inline-block;
       }
