@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: Home
 permalink: /
 subtitle: <a href='https://vi.kaist.ac.kr/'>VILAB KAIST</a>
 availability: Open to research internships · Spring 2027 # badge under the subtitle; remove this line to hide it
