@@ -37,8 +37,9 @@ education:
 research_interests:
   topics:
     - "Video-to-Audio"
+    - "Image / Video Restoration"
     - "Video Diffusion"
     - "MA-RL"
 ---
 
-Hello! I am a third-year Ph.D. student in VILAB led by Prof. Kuk-Jin Yoon in the Department of Mechanical Engineering at KAIST. My current research focuses on video-to-audio generation, [video diffusion](#cho2026counterfactual), and [multi-agent reinforcement learning (MA-RL)](#jeong2026zeroshot). Previously, I worked on robust visual perception with novel sensors such as event cameras, covering [optical flow](#cho2025learning), [image restoration](#jeong2027scaling), and [multi-sensor datasets](#cho2026) for autonomous driving. My papers in this area include an **Oral** at AAAI 2027 and **Highlights** at CVPR 2026 and ICCV 2025. Through this work, I have gained extensive hands-on experience in building large-scale datasets and handling multi-sensor systems, including event, RGB, and thermal cameras, 4D radar, and LiDAR.
+Hello! I am a third-year Ph.D. student in VILAB led by Prof. Kuk-Jin Yoon in the Department of Mechanical Engineering at KAIST. My current research focuses on video-to-audio generation, [image and video restoration](#jeong2025robust), [video diffusion](#cho2026counterfactual), and [multi-agent reinforcement learning (MA-RL)](#jeong2026zeroshot). Previously, I worked on robust visual perception with novel sensors such as event cameras, covering [optical flow](#cho2025learning), [image restoration](#jeong2027scaling), and [multi-sensor datasets](#cho2026) for autonomous driving. My papers in this area include an **Oral** at AAAI 2027 and **Highlights** at CVPR 2026 and ICCV 2025. Through this work, I have gained extensive hands-on experience in building large-scale datasets and handling multi-sensor systems, including event, RGB, and thermal cameras, 4D radar, and LiDAR.

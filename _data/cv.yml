@@ -60,6 +60,7 @@ cv:
       - name: Computer Vision and Machine Learning
         keywords:
           - Video-to-Audio
+          - Image / Video Restoration
           - Video Diffusion Models
           - Multi-Agent Reinforcement Learning
           - Novel Sensors (Event Camera, LiDAR, RADAR)
