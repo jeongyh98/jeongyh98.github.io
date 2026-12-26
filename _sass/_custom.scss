@@ -82,6 +82,34 @@ body {
   color: var(--global-text-color-light);
 }
 
+// Publications: topic buttons above the list on the home page
+.publication-filter:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 1.25rem;
+}
+
+.publication-filter button {
+  padding: 0.2rem 0.7rem;
+  border: 1px solid color-mix(in srgb, var(--global-text-color) 25%, transparent);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--global-text-color);
+  font-size: 0.8rem;
+
+  &:hover {
+    border-color: var(--global-theme-color);
+    color: var(--global-theme-color);
+  }
+
+  &[aria-pressed="true"] {
+    border-color: var(--global-theme-color);
+    background: var(--global-theme-color);
+    color: var(--global-bg-color);
+  }
+}
+
 .paper-meta {
   display: flex;
   align-items: center;

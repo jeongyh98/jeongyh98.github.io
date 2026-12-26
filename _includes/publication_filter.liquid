@@ -1,0 +1,14 @@
+{% comment %}
+  Topic buttons above the publication list on the home page. The buttons come from `publication_topics` in
+  _pages/about.md and match the `topics` field in _bibliography/papers.bib. A topic without papers gets no button,
+  so its button appears by itself once a paper uses it.
+{% endcomment %}
+{% if page.publication_topics %}
+  <div class="publication-filter" role="group" aria-label="Filter publications by topic" hidden>
+    <button type="button" data-topic="all" aria-pressed="true">All</button>
+    {% for topic in page.publication_topics %}
+      <button type="button" data-topic="{{ topic.key }}" aria-pressed="false">{{ topic.label }}</button>
+    {% endfor %}
+  </div>
+  <script defer src="{{ '/assets/js/publication-filter.js' | relative_url | bust_file_cache }}" type="text/javascript"></script>
+{% endif %}
