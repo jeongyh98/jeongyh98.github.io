@@ -76,6 +76,7 @@ cv:
         publisher: The 41st Annual AAAI Conference on Artificial Intelligence (AAAI-27), 2027
         releaseDate: 2027
         summary: "Changgyoon Oh*, Seonkyu Song*, Yuhwan Jeong*, Minseok Kim, and Kuk-Jin Yoon"
+        url: https://arxiv.org/abs/2612.24048
 
       - title: "[P3] Do LLMs Act on What They Know? From Partner Representations to Cooperative Actions"
         url: https://arxiv.org/abs/2610.08129
