@@ -47,7 +47,7 @@ cv:
         end_date: 2017
 
     Experience:
-      - company: Inbody
+      - company: InBody Co., Ltd.
         position: Co-op KAIST Intern
         location: Seoul, South Korea
         start_date: 2020
@@ -176,7 +176,7 @@ cv:
 
     Projects:
       - name: Development of Data Augmentation and Sensor Fusion Technologies for Robust Autonomous Driving
-        summary: Funded by 42DOT
+        summary: Funded by 42dot
         start_date: 2024
         end_date: 2025
         highlights:
