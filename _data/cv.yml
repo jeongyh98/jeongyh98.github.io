@@ -65,6 +65,13 @@ cv:
           - Multi-Agent Reinforcement Learning
           - Novel Sensors (Event Camera, LiDAR, RADAR)
 
+    Skills:
+      - name: Programming
+        keywords:
+          - Python
+          - PyTorch
+          - ROS
+
     Publications:
       - title: "[C13] Scaling Event-Based Deblurring Supervision via Event-Guided Reblurring"
         publisher: The 41st Annual AAAI Conference on Artificial Intelligence (AAAI-27), 2027
