@@ -61,7 +61,7 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "projects-development-of-data-augmentation-and-sensor-fusion-technologies-for-robust-autonomous-driving",
           title: 'Development of Data Augmentation and Sensor Fusion Technologies for Robust Autonomous Driving',
-          description: "Project Leader · December 2024 – December 2025 · Funded by 42DOT",
+          description: "Project Leader · December 2024 – December 2025 · Funded by 42dot",
           section: "Projects",handler: () => {
               window.location.href = "/projects/1_project/";
             },},{id: "projects-computer-vision-research-based-on-multimodal-cameras-for-robust-autonomous-driving",
