@@ -13,7 +13,7 @@ layout: default
     </h1>
     <p class="desc">{{ page.subtitle }}</p>
     {% if page.availability %}
-      <div class="availability"><span class="dot"></span>{{ page.availability }}</div>
+      <div class="availability"><span class="dot"></span>{{ page.availability | replace: ' · ', '&nbsp;· ' }}</div>
     {% endif %}
   </header>
 

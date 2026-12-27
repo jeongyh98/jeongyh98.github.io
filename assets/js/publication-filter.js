@@ -1,4 +1,5 @@
 // Home page: show only the papers of the selected topic (buttons in _includes/publication_filter.liquid).
+// The first button is selected when the page opens.
 document.addEventListener("DOMContentLoaded", () => {
   const filter = document.querySelector(".publication-filter");
   if (!filter) return;
@@ -25,12 +26,15 @@ document.addEventListener("DOMContentLoaded", () => {
       button.remove();
     }
   });
+  select(filter.querySelector("button").dataset.topic);
   filter.hidden = false;
 
-  // Links in the intro point to papers on this page. If the paper is filtered out, show all papers first.
-  document.addEventListener("click", (event) => {
-    const link = event.target.closest('a[href^="#"]');
-    const paper = link && document.getElementById(link.hash.slice(1))?.closest("li");
-    if (paper?.hidden) select("all");
-  });
+  // A link to a paper that is filtered out, in the intro or in the address bar, shows all papers first.
+  const reveal = (hash) => {
+    const target = hash ? document.getElementById(hash.slice(1)) : null;
+    if (target?.closest("li")?.hidden) select("all");
+    return target;
+  };
+  document.addEventListener("click", (event) => reveal(event.target.closest('a[href^="#"]')?.hash));
+  reveal(location.hash)?.scrollIntoView();
 });

@@ -31,6 +31,28 @@ body {
   font-family: inherit;
 }
 
+// About page on phones: a smaller photo with the contact list next to it, so the intro starts on the first screen
+@media (max-width: 575.98px) {
+  .profile {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    margin: 0 0 1rem;
+
+    figure {
+      flex: 0 0 38%;
+      margin: 0;
+    }
+
+    .more-info {
+      flex: 1;
+      min-width: 0;
+      margin: 0;
+      font-size: 0.9rem;
+    }
+  }
+}
+
 // About page: "Open to research internships" badge under the subtitle
 .availability {
   display: inline-flex;
@@ -44,8 +66,10 @@ body {
   color: var(--global-theme-color);
   font-size: 0.85rem;
   font-weight: 500;
+  text-wrap: balance; // on phones the text takes two lines; break it before the seasons
 
   .dot {
+    flex: none;
     width: 0.5rem;
     height: 0.5rem;
     border-radius: 50%;
